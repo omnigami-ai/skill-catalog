@@ -78,6 +78,7 @@ and the [gallery of launch videos made with AI coding agents](https://omnigami.a
 | [After Dark Product Site](https://omnigami.ai/skills/after-dark-product-site) | Warm-black serif pages, with a cinematic opening. | Pro |
 | [Daylight Photo Site](https://omnigami.ai/skills/daylight-photo-site) | Big photographs, quiet pages and your real product. | Pro |
 | [Color Field Product Site](https://omnigami.ai/skills/color-field-product-site) | Bright color fields, bold type and your real product. | Pro |
+| [Night Shift SaaS Site](https://omnigami.ai/skills/night-shift-saas-site) | An after-hours dark site, with a quiet component reveal. | Pro |
 
 ## Decks
 
