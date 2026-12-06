@@ -75,6 +75,9 @@ and the [gallery of launch videos made with AI coding agents](https://omnigami.a
 | [Dark Technical Product Site](https://omnigami.ai/skills/dark-technical-product-site) | An engineered, dark website for a precise product. | Pro |
 | [Photo Glass Product Site](https://omnigami.ai/skills/photo-glass-product-site) | Your product, photographed in its world, behind glass. | Pro |
 | [Calm Health App Site](https://omnigami.ai/skills/calm-health-app-site) | A calm, clear website for an app people trust. | Pro |
+| [After Dark Product Site](https://omnigami.ai/skills/after-dark-product-site) | Warm-black serif pages, with a cinematic opening. | Pro |
+| [Daylight Photo Site](https://omnigami.ai/skills/daylight-photo-site) | Big photographs, quiet pages and your real product. | Pro |
+| [Color Field Product Site](https://omnigami.ai/skills/color-field-product-site) | Bright color fields, bold type and your real product. | Pro |
 
 ## Decks
 
